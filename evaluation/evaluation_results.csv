@@ -1,0 +1,8 @@
+question,expected_column,predicted_column,expected_operation,predicted_operation,expected_group,predicted_group,correct
+What is the total revenue?,revenue,revenue,sum,sum,,,True
+What is the average revenue?,revenue,revenue,average,average,,,True
+What is the total number of units?,units,units,sum,sum,,,True
+What is the maximum revenue?,revenue,revenue,max,max,,,True
+What is the minimum revenue?,revenue,revenue,min,min,,,True
+Show total revenue by category,revenue,revenue,sum,sum,category,category,True
+Show total units by category,units,units,sum,sum,category,category,True

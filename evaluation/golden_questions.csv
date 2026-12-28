@@ -1,0 +1,8 @@
+question,target_column,operation,group_by
+What is the total revenue?,revenue,sum,
+What is the average revenue?,revenue,average,
+What is the total number of units?,units,sum,
+What is the maximum revenue?,revenue,max,
+What is the minimum revenue?,revenue,min,
+Show total revenue by category,revenue,sum,category
+Show total units by category,units,sum,category
